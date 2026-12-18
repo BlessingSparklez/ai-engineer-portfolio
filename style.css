@@ -881,3 +881,66 @@ main {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* ==============================
+   CV / RESUME SECTION
+================================= */
+
+.cv-section {
+    text-align: center;
+    position: relative;
+}
+
+.cv-section .section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.cv-section .section-heading > p:last-of-type {
+    line-height: 1.8;
+    margin: 15px auto 25px;
+}
+
+.cv-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.cv-buttons .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cv-buttons .btn:hover {
+    transform: translateY(-4px);
+}
+
+.cv-buttons .primary-btn:hover {
+    box-shadow: 0 0 20px rgba(130, 90, 255, 0.5);
+}
+
+.cv-buttons .secondary-btn:hover {
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.3);
+}
+
+@media (max-width: 600px) {
+    .cv-buttons {
+        flex-direction: column;
+    }
+
+    .cv-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
