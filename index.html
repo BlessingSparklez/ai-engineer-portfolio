@@ -414,46 +414,74 @@
 
             <div class="contact-container">
 
-                <form
-                    id="contact-form"
-                    class="contact-form"
-                    action="https://formspree.io/f/ACTUAL_FORM_ID"
-                    method="POST">
+                
+            <form
+                id="contact-form"
+                class="contact-form"
+                action="https://formspree.io/f/meakvedn"
+                method="POST">
 
+                <div class="form-group">
+                    <label for="client-name">Full Name *</label>
                     <input
                         type="text"
+                        id="client-name"
                         name="name"
                         placeholder="Enter your full name"
                         required>
+                </div>
 
+                <div class="form-group">
+                    <label for="client-email">Email Address *</label>
                     <input
                         type="email"
+                        id="client-email"
                         name="email"
                         placeholder="example@email.com"
                         required>
+                </div>
 
+                <div class="form-group">
+                    <label for="client-whatsapp">WhatsApp Number *</label>
                     <input
                         type="tel"
+                        id="client-whatsapp"
                         name="whatsapp"
                         placeholder="+234..."
                         required>
+                </div>
 
+                <div class="form-group">
+                    <label for="client-github">GitHub Profile (Optional)</label>
                     <input
                         type="url"
+                        id="client-github"
                         name="github"
                         placeholder="https://github.com/username">
+                </div>
 
+                <div class="form-group">
+                    <label for="client-message">Your Message *</label>
                     <textarea
+                        id="client-message"
                         name="message"
                         rows="8"
                         maxlength="15000"
                         placeholder="Tell me about your project, idea or opportunity..."
                         required></textarea>
 
-                    <button type="submit" class="btn primary-btn">
-                        Send Message
-                    </button>
-                </form>
+                <div class="word-counter">
+                    <span id="word-count">0</span>/500 words
+                </div>
+            </div>
+
+            <button type="submit" class="btn primary-btn">
+                Send Message
+            </button>
+
+            <p id="form-status" aria-live="polite"></p>
+
+        </form>
 
                 <div class="contact-details">
 
